@@ -133,7 +133,6 @@ These are set with `#define`s at the top of `SMC3Pico.ino`:
 - Runs on the RP2040 with native USB serial
 - Settings are kept in flash instead of EEPROM
 - Feedback uses a fixed-point running average for smoother, more precise readings
-- PWM frequency can be changed at run time with `[~x]` and is saved with the other settings
 - Feedback pots run at 3.3 V instead of 5 V
 
 ## Credits
