@@ -139,7 +139,7 @@ These are set with `#define`s at the top of `SMC3Pico.ino`:
 ## Credits
 
 - **SMC3** (the original Arduino firmware and the SMC3 Utility) was created by **Joshua Martin**: [github.com/SimulatorMotorController/SMC3](https://github.com/SimulatorMotorController/SMC3).
-- Raspberry Pi Pico port, ADC input smoothing and run-time PWM frequency setting by Ron Ostafichuk.
+- Raspberry Pi Pico port, ADC input smoothing by Ron Ostafichuk.
 
 ## License
 
