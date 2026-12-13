@@ -1,6 +1,6 @@
 # SMC3Pico
 
-A port of the **SMC3** motion simulator motor controller firmware from the Arduino UNO to the **Raspberry Pi Pico** (RP2040).
+A port of the **SMC3** motion simulator motor controller firmware from the Arduino UNO to the **Raspberry Pi Pico** (RP2040).  See https://sites.google.com/view/ronostafichukmotionrig for more details.
 
 SMC3Pico drives up to **3 DC motors** in closed-loop position control (PID), using a potentiometer on each actuator for position feedback. It speaks the same serial protocol as the original SMC3, so it works with the existing **SMC3 Utility** for setup and tuning and with **SimTools** (or any other software that talks SMC3) for driving a motion simulator.
 
